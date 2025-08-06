@@ -1,0 +1,135 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.bestSwiper {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 60px;
+  position: relative;
+  margin-bottom: 50px;
+}
+
+.bestSwiper .swiper-wrapper {
+  display: flex;
+}
+
+.bestSwiper .swiper-slide {
+  height: 430px;
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.bestSwiper .swiper-slide .image-wrapper {
+  flex: 0 0 250px;
+  width: 100%;
+  background: white;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.bestSwiper .swiper-slide .image-wrapper img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.bestSwiper .swiper-slide .slide-info {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow: hidden;
+}
+
+.bestSwiper .swiper-slide .slide-info strong {
+  font-size: 16px;
+  color: #6b4c3b;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bestSwiper .swiper-slide .slide-info p {
+  font-size: 13px;
+  color: #8c6a4c;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 네비게이션 버튼 */
+.bestSwiper .swiper-button-next,
+.bestSwiper .swiper-button-prev {
+  width: 40px;
+  height: 40px;
+  background: rgba(107, 76, 59, 0.3);
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  z-index: 10;
+  transition: background-color 0.3s ease;
+}
+
+.bestSwiper .swiper-button-next:hover,
+.bestSwiper .swiper-button-prev:hover {
+  background: rgba(107, 76, 59, 0.6);
+}
+
+.bestSwiper .swiper-button-next::after,
+.bestSwiper .swiper-button-prev::after {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+.bestSwiper .swiper-button-next {
+  right: 20px;
+}
+
+.bestSwiper .swiper-button-prev {
+  left: 20px;
+}
+
+/* 페이지네이션 */
+.bestSwiper .swiper-pagination {
+  position: relative !important;
+  margin-top: 20px;
+  text-align: center;
+  width: 100%;
+  bottom: auto !important;
+  left: auto !important;
+  transform: none !important;
+}
+
+.bestSwiper .swiper-slide a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.bestSwiper .swiper-slide a:visited,
+.bestSwiper .swiper-slide a:hover,
+.bestSwiper .swiper-slide a:focus,
+.bestSwiper .swiper-slide a:active {
+  text-decoration: none;
+  color: inherit;
+}

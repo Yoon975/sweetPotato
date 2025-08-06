@@ -1,0 +1,58 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8">
+<link rel="stylesheet" href="${pageContext.request.contextPath}/resources/css/userLogin.css" />
+<title>호박고구마켓</title></head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+$(function () {
+    let isVisible = false;
+
+    $('#togglePwIcon').on('click', function () {
+        const pwInput = $('#user_pw');
+        isVisible = !isVisible;
+
+        pwInput.attr('type', isVisible ? 'text' : 'password');
+
+        const contextPath = "${pageContext.request.contextPath}";
+        const iconSrc = isVisible 
+            ? contextPath + "/img/icon/passwordBlind.png" 
+            : contextPath + "/img/icon/passwordSee.png";
+
+        $(this).attr('src', iconSrc);
+    });
+});
+</script>
+<body>
+<%@ include file="../header.jsp" %>
+	<h1>로그인</h1>
+	<hr>
+	<form action="${contextPath}/user/loginOk.do" method="post">
+		<table>
+			<tr>
+				<td>아이디</td>
+				<td><input type="text" name="userid"></td>
+			</tr>
+			<tr>
+			    <td>비밀번호</td>
+			    <td>
+			        <div class="password-wrapper">
+			            <input type="password" name="user_pw" id="user_pw" placeholder="5자~20자">
+			            <img src="${pageContext.request.contextPath}/img/icon/passwordSee.png" alt="비밀번호 보기"
+			                 id="togglePwIcon" />
+			        </div>
+			    </td>
+			</tr>
+				<td colspan="2">
+					<input type="submit" value="로그인">
+					<input type="button" value="회원가입" onclick="location.href = '${contextPath}/user/insert.do'">
+				</td>
+			</tr>	
+		</table>
+	</form>
+<%@ include file="../footer.jsp" %>
+</body>
+</html>

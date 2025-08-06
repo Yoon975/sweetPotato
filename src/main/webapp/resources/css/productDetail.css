@@ -1,0 +1,204 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.1);
+  padding: 25px 30px;
+  font-family: 'Noto Sans KR', sans-serif;
+  color: #333;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 12px;
+  font-size: 1rem;
+}
+
+table td {
+  padding: 10px 15px;
+  vertical-align: middle;
+  background-color: #fafafa;
+  border-radius: 6px;
+  box-shadow: inset 0 0 5px rgb(0 0 0 / 0.03);
+}
+
+table tr td:first-child {
+  font-weight: 600;
+  width: 130px;
+  color: #ff9a5b;
+}
+
+/* 이미지가 있는 td를 position: relative로 설정 */
+table tr td:last-child {
+  position: relative;
+  max-width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.1);
+  object-fit: cover;
+}
+
+/* 이미지 스타일 */
+table tr td:last-child img {
+  max-width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.1);
+  object-fit: cover;
+}
+
+/* 찜 버튼 래퍼 - 이미지 오른쪽 아래 고정 */
+.like-button-wrapper {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 8px;
+  padding: 5px 8px;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.15);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* 찜 버튼 이미지 크기 */
+.like-button-wrapper img {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  vertical-align: middle;
+  display: block;
+}
+
+#button {
+  text-align: center;
+  margin-top: 20px;
+}
+
+#button input[type="button"],
+#button button {
+  background-color: #ff9a5b;
+  border: none;
+  color: white;
+  font-weight: 700;
+  padding: 10px 22px;
+  margin: 0 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgb(255 154 91 / 0.4);
+  transition: background-color 0.3s ease;
+}
+
+#button input[type="button"]:hover,
+#button button:hover {
+  background-color: #e3823f;
+}
+
+#reviewToggleBtn {
+  background-color: #ff8f3b;
+  border-radius: 8px;
+  padding: 12px 28px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  box-shadow: 0 5px 15px rgb(255 143 59 / 0.3);
+  transition: background-color 0.3s ease;
+  border: none;
+  color: white;
+  cursor: pointer;
+  display: block;
+  margin: 25px auto 0 auto;
+}
+
+#reviewToggleBtn:hover {
+  background-color: #d9742d;
+}
+
+#reviewArea {
+  display: none;
+  background-color: #fff4e6;
+  border-radius: 12px;
+  padding: 20px 25px;
+  margin-top: 25px;
+  box-shadow: 0 6px 14px rgb(255 154 91 / 0.15);
+}
+
+.reviewItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  border-bottom: 1px solid #ffc8a2;
+  padding: 18px 0;
+}
+
+.reviewItem:last-child {
+  border-bottom: none;
+}
+
+.reviewItem p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+  color: #a35d30;
+  flex: 1;
+}
+
+.reviewItem strong {
+  color: #c96a1e;
+}
+
+.reviewItem img {
+  margin-top: 0;
+  max-width: 160px;
+  width: 150px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgb(201 106 30 / 0.3);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.btn-purchase {
+  background-color: #ff9a5b;
+  border: none;
+  color: white;
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(255, 154, 91, 0.4);
+  transition: background-color 0.3s ease;
+}
+
+.btn-purchase:hover {
+  background-color: #e3823f;
+}
+
+.btn-like, .btn-like-cancel {
+  background-color: #ff9a5b;
+  border: none;
+  color: white;
+  font-weight: 700;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(255, 154, 91, 0.4);
+  transition: background-color 0.3s ease;
+  font-size: 1rem;
+}
+
+.btn-like:hover, .btn-like-cancel:hover {
+  background-color: #e3823f;
+}
+
+.btn-like-cancel {
+  background-color: #a54b3f;
+  box-shadow: 0 4px 8px rgba(165, 75, 63, 0.4);
+}
+
+.btn-like-cancel:hover {
+  background-color: #7b392f;
+}

@@ -1,0 +1,130 @@
+body {
+    font-family: '맑은 고딕', sans-serif;
+    background-color: #fffaf5;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #fffdf9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #f57c00;
+    margin-bottom: 20px;
+}
+
+hr {
+    border: none;
+    border-bottom: 1px solid #ffd5b0;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+}
+
+td {
+    padding: 8px 10px;
+    vertical-align: middle;
+}
+
+input[type="text"],
+input[type="password"],
+textarea,
+select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1.5px solid #ffd5b0;
+    border-radius: 8px;
+    background-color: #fffaf5;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+input[type="button"],
+input[type="reset"],
+input[type="submit"],
+button {
+    background-color: #f2a365;
+    border: none;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 1rem;
+}
+
+input[type="button"]:hover,
+input[type="reset"]:hover,
+input[type="submit"]:hover,
+button:hover {
+    background-color: #e07b39;
+}
+
+/* 활성화 상태 표시용 */
+.active {
+    background: lime;
+}
+
+/* 이메일 입력 그룹 한 줄 처리 */
+.email-input-group {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    width: 100%;
+    flex-wrap: nowrap;
+}
+
+.email-input-group input[type="text"] {
+    flex: 2 1 auto;
+    min-width: 0;
+}
+
+.email-input-group .at-symbol {
+    font-weight: bold;
+    color: #666;
+    padding: 0 6px;
+    user-select: none;
+}
+
+.email-input-group select {
+    flex: 1 1 auto;
+    min-width: 130px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1.5px solid #ffbb66;
+    background-color: #fffaf5;
+    font-size: 1rem;
+}
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 35px; /* 아이콘 공간 확보 */
+    box-sizing: border-box;
+}
+
+.password-wrapper img {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}

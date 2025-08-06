@@ -1,0 +1,138 @@
+body {
+    font-family: 'Noto Sans KR', 'Arial', sans-serif;
+    background: linear-gradient(135deg, #fff7f2 0%, #ffe9dd 100%);
+    color: #6b4b2d;
+    margin: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #fff3e9;
+    border-radius: 20px;
+    padding: 40px 50px;
+    box-shadow: 0 8px 25px rgba(242, 163, 101, 0.15);
+}
+
+h1, h3 {
+    color: #f2a365;
+    font-weight: 700;
+    margin-bottom: 25px;
+    letter-spacing: 0.03em;
+}
+
+table {
+    margin: 0 auto;
+    width: 800px;
+    border-collapse: separate;
+    border-spacing: 0 20px;
+    margin-bottom: 40px;
+    border: none;
+}
+
+table td, table th {
+    background: #ffe6d5;
+    border-radius: 15px;
+    padding: 18px 20px;
+    vertical-align: middle;
+    font-size: 16px;
+    box-shadow: 1.5px 1.5px 7px rgba(242, 163, 101, 0.1);
+    border: none;
+    color: #7a5230;
+}
+
+table th {
+    background: #f2a365;
+    color: #fff8f0;
+    font-weight: 700;
+    font-size: 18px;
+    box-shadow: none;
+    border: none;
+}
+
+a {
+    color: #f2a365;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #ff9950;
+    text-decoration: underline;
+}
+
+input[type="button"] {
+    background: #f2a365;
+    color: #fff8f0;
+    border: none;
+    padding: 14px 36px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 35px;
+    cursor: pointer;
+    margin-right: 18px;
+    transition: background 0.35s ease, box-shadow 0.35s ease;
+    box-shadow: 0 6px 15px rgba(242, 163, 101, 0.3);
+}
+
+input[type="button"]:hover {
+    background: #ff9950;
+    box-shadow: 0 9px 25px rgba(255, 153, 80, 0.5);
+}
+
+hr {
+    border: none;
+    border-bottom: 2px solid #f8cdb0;
+    margin: 45px 0;
+}
+
+p {
+    font-size: 17px;
+    color: #a17a4e;
+    font-style: italic;
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+/* 숨김 상품용 */
+.hidden-product {
+    display: none;
+    height: 0;
+    visibility: hidden;
+}
+
+/* 숨김 위시리스트용 */
+.hidden-wishList {
+    display: none;
+    height: 0;
+    visibility: hidden;
+}
+
+/* 더보기 버튼 wrapper */
+.more-btn-wrapper {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+/* 더보기 버튼 */
+.btn-detail-search {
+    background-color: #fff3e0;
+    border: none;
+    color: #fb8c00;
+    font-size: 14px;
+    padding: 4px 12px;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* 더보기 버튼 호버 효과 */
+.btn-detail-search:hover {
+    background-color: #ff9950;
+    box-shadow: 0 9px 25px rgba(255, 153, 80, 0.5);
+}
+

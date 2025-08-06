@@ -1,0 +1,21 @@
+.noproduct {
+  font-family: 'Noto Sans KR', sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  
+  align-items: center;    
+  width: 100%;
+  text-align: center;
+  background-color: #fafafa;
+}
+
+.noproduct h1 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.noproduct p {
+  font-size: 14px;
+  color: #999;
+}

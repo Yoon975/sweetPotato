@@ -1,0 +1,88 @@
+body {
+  font-family: '맑은 고딕', sans-serif;
+  background-color: #fffaf5;
+  margin: 0;
+  padding: 20px;
+}
+
+.product-table {
+  width: 800px;
+  margin: auto;
+  background-color: #fffdf9;
+  border-collapse: separate;
+  border-spacing: 0 12px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.07);
+}
+
+.product-table td {
+  padding: 8px 12px;
+  vertical-align: middle;
+}
+
+.product-table input[type="text"],
+.product-table input[type="number"],
+.product-table input[type="url"],
+.product-table input[type="file"],
+.product-table select,
+.product-table textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 2px solid #ffd5b0;
+  border-radius: 10px;
+  background-color: #fffaf5;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.product-table textarea {
+  resize: vertical;
+}
+
+.product-table input[type="submit"],
+.product-table input[type="reset"],
+.product-table button {
+  background-color: #f2a365;
+  border: none;
+  color: white;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 1rem;
+  margin-right: 10px;
+}
+
+.product-table input[type="submit"]:hover,
+.product-table input[type="reset"]:hover,
+.product-table button:hover {
+  background-color: #e07b39;
+}
+
+.form-buttons {
+  text-align: center;
+  padding-top: 20px;
+}
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 35px; /* 아이콘 공간 확보 */
+    box-sizing: border-box;
+}
+
+.password-wrapper img {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}

@@ -1,0 +1,37 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fffefb;
+}
+
+.notice-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  line-height: 1.6;
+}
+
+h1 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #444;
+}
+
+.notice-item {
+  margin-bottom: 30px;
+  background-color: #fff;
+}
+
+.notice-title {
+  color: #e65100;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.notice-content {
+  color: #333;
+  white-space: pre-line;
+}

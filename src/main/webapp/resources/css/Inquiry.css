@@ -1,0 +1,75 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+/* 기존 .logo → .inquiry-logo 변경 */
+.inquiry-logo {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.inquiry-logo img {
+  width: 300px;
+  height: auto;
+}
+
+.contact-text {
+  text-align: center;
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.qna {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.qna > p {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.qna-item {
+  margin-bottom: 15px;
+}
+
+.question {
+  cursor: pointer;
+  background-color: #eaeaea;
+  padding: 12px 16px;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.question:hover {
+  background-color: #dcdcdc;
+}
+
+.answer {
+  display: none;
+  padding: 12px 16px;
+  background-color: #f5f5f5;
+  margin-top: 5px;
+  border-left: 4px solid #ff9a5b;
+  line-height: 1.6;
+}
